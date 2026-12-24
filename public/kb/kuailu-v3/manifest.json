@@ -9,7 +9,7 @@
   "knowledgePointCount": 543,
   "defaultDocId": "5219de73053f83d3",
   "exportUrl": "kb/kuailu-v3/export.json",
-  "generatedAt": "2026-11-05T12:27:51.982Z",
+  "generatedAt": "2026-12-24T09:53:25.255Z",
   "docs": [
     {
       "id": "5219de73053f83d3",
@@ -508,9 +508,9 @@
         "安全与合规能力"
       ],
       "category": "品牌信息",
-      "readTime": 2,
+      "readTime": 5,
       "unitCount": 1,
-      "updatedAt": "2026-11-05T12:27:41.276Z",
+      "updatedAt": "2026-12-24T09:53:03.799Z",
       "contentUrl": "kb/kuailu-v3/docs/f7ecf94a82a6f0c5.json",
       "mediaEvidence": {
         "recognized": true,
@@ -1339,9 +1339,9 @@
         "数据与安全问题"
       ],
       "category": "品牌信息",
-      "readTime": 2,
+      "readTime": 3,
       "unitCount": 1,
-      "updatedAt": "2026-09-30T09:30:05.835Z",
+      "updatedAt": "2026-12-24T09:38:30.963Z",
       "contentUrl": "kb/kuailu-v3/docs/4385e17fbd8b21c1.json"
     },
     {
@@ -1643,9 +1643,9 @@
         "快鹭KuWork"
       ],
       "category": "产品信息",
-      "readTime": 2,
+      "readTime": 3,
       "unitCount": 1,
-      "updatedAt": "2026-11-03T06:20:00.534Z",
+      "updatedAt": "2026-12-24T09:38:30.989Z",
       "contentUrl": "kb/kuailu-v3/docs/d2fbc1d33275f882.json"
     },
     {
@@ -1759,9 +1759,9 @@
         "快鹭KuWork｜功能模块"
       ],
       "category": "产品信息",
-      "readTime": 4,
+      "readTime": 14,
       "unitCount": 1,
-      "updatedAt": "2026-11-05T12:27:41.277Z",
+      "updatedAt": "2026-12-24T09:53:03.800Z",
       "contentUrl": "kb/kuailu-v3/docs/c89b0e2b2cfb4f5a.json",
       "mediaEvidence": {
         "recognized": true,
@@ -1814,9 +1814,9 @@
         "快鹭KuWork｜核心优势"
       ],
       "category": "产品信息",
-      "readTime": 3,
+      "readTime": 4,
       "unitCount": 1,
-      "updatedAt": "2026-11-05T12:27:41.277Z",
+      "updatedAt": "2026-12-24T09:38:31.507Z",
       "contentUrl": "kb/kuailu-v3/docs/85c6449709e8c858.json",
       "mediaEvidence": {
         "recognized": true,
@@ -1852,9 +1852,9 @@
         "快鹭KuWork｜核心使用场景"
       ],
       "category": "产品信息",
-      "readTime": 4,
+      "readTime": 5,
       "unitCount": 1,
-      "updatedAt": "2026-11-05T12:27:41.277Z",
+      "updatedAt": "2026-12-24T09:53:03.801Z",
       "contentUrl": "kb/kuailu-v3/docs/fcc0a6a5c9dd77c8.json",
       "mediaEvidence": {
         "recognized": true,
@@ -1890,9 +1890,9 @@
         "快鹭KuWork｜核心QA用户册"
       ],
       "category": "产品信息",
-      "readTime": 5,
+      "readTime": 9,
       "unitCount": 1,
-      "updatedAt": "2026-11-05T12:27:41.277Z",
+      "updatedAt": "2026-12-24T09:53:03.801Z",
       "contentUrl": "kb/kuailu-v3/docs/feee8f7d16d69d92.json",
       "mediaEvidence": {
         "recognized": true,
@@ -1931,9 +1931,9 @@
         "快鹭KuWork｜行业解决方案"
       ],
       "category": "产品信息",
-      "readTime": 3,
+      "readTime": 8,
       "unitCount": 1,
-      "updatedAt": "2026-11-05T12:27:41.277Z",
+      "updatedAt": "2026-12-24T09:53:03.802Z",
       "contentUrl": "kb/kuailu-v3/docs/6bd824c78c05394b.json",
       "mediaEvidence": {
         "recognized": true,
